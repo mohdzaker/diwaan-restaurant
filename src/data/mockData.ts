@@ -7,7 +7,7 @@ export const siteConfig = {
   addressLine1: '68 Adelaide Terrace',
   addressLine2: 'Newcastle, NE4 5BD',
   email: 'hello@diwaanrestaurant.co.uk',
-  phone: '+44 191 273 0000',
+  phone: '+44 777 683 6617',
   website: 'diwaanrestaurant.co.uk',
   rating: '4.4',
   year: '2024',
